@@ -1,0 +1,41 @@
+
+# PROJECT 1: STUDENT REPORT GENERATOR
+
+# Student Information
+name = "T Rahul"
+age = 30
+course = "Python for AI"
+is_learning = True
+
+# Subject Marks
+python = 485
+maths = 490
+computer = 480
+llm = 482
+agent = 492 
+
+# Calculations
+total = python + maths + computer + llm + agent
+average = total / 5
+
+# Student Report
+print("===== STUDENT REPORT =====")
+
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
+print("Currently Learning:", is_learning)
+
+print("\n===== EXAM RESULTS =====")
+
+print("Python:", python)
+print("Maths:", maths)
+print("Computer:", computer)
+print("llm:", llm)
+print("agent:", agent)
+
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("passed =:", True)
+
+print("==========================")
